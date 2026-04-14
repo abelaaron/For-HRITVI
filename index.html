@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 💖 BACKGROUND HEART ANIMATION -->
+<div class="bg-hearts">
+  <div class="heart">
+    <div class="heart-piece-0"></div>
+    <div class="heart-piece-1"></div>
+    <div class="heart-piece-2"></div>
+    <div class="heart-piece-3"></div>
+    <div class="heart-piece-4"></div>
+    <div class="heart-piece-5"></div>
+    <div class="heart-piece-6"></div>
+    <div class="heart-piece-7"></div>
+    <div class="heart-piece-8"></div>
+  </div>
+</div>
+
+<div id="start" class="center">
+  <h1>I made something for you... ❤️</h1>
+  <button onclick="startGame()">Open</button>
+</div>
+
+<div id="game" class="center hidden">
+  <h1 id="text"></h1>
+  <div id="choices"></div>
+</div>
+
+<div id="finalScreen">
+  <h1 class="loveText">I LOVE YOU ❤️</h1>
+</div>
+
+<audio id="music" src="music.mp3"></audio>
+<audio id="typingSound" src="typing.mp3"></audio>
+<audio id="popSound" src="pop.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial;
+  overflow: hidden;
+}
+
+/* 💖 BACKGROUND HEARTS */
+.bg-hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.15; /* 👈 LOW VISIBILITY */
+  z-index: 0;
+  pointer-events: none;
+}
+
+.heart {
+  position: relative;
+  width: 138px;
+}
+
+[class*="heart-piece-"] {
+  position: absolute;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+}
+
+/* colors */
+.heart-piece-0 { left:0px; background:#ec2d73; animation:piece0 3.2s infinite; }
+.heart-piece-1 { left:16px; background:#eb5324; animation:piece1 3.2s infinite; }
+.heart-piece-2 { left:32px; background:#fdc800; animation:piece2 3.2s infinite; }
+.heart-piece-3 { left:48px; background:#47b264; animation:piece3 3.2s infinite; }
+.heart-piece-4 { left:64px; background:#1470bd; animation:piece4 3.2s infinite; }
+.heart-piece-5 { left:80px; background:#76469a; animation:piece3 3.2s infinite; }
+.heart-piece-6 { left:96px; background:#ec2d73; animation:piece2 3.2s infinite; }
+.heart-piece-7 { left:112px; background:#eb5324; animation:piece1 3.2s infinite; }
+.heart-piece-8 { left:128px; background:#fdc800; animation:piece0 3.2s infinite; }
+
+/* animations */
+@keyframes piece4 {
+  0%,100%{height:10px;top:-5px;}
+  50%{height:90px;top:-30px;}
+}
+@keyframes piece3 {
+  0%,100%{height:10px;top:-5px;}
+  50%{height:80px;top:-35px;}
+}
+@keyframes piece2 {
+  0%,100%{height:10px;top:-5px;}
+  50%{height:70px;top:-30px;}
+}
+@keyframes piece1 {
+  0%,100%{height:10px;top:-5px;}
+  50%{height:50px;top:-25px;}
+}
+@keyframes piece0 {
+  0%,100%{height:10px;top:-5px;}
+  50%{height:30px;top:-15px;}
+}
+
+/* center content */
+.center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+  z-index: 2;
+}
+
+.hidden { display:none; }
+
+button {
+  padding: 12px 20px;
+  border-radius: 20px;
+  border: none;
+  margin: 10px;
+  cursor: pointer;
+  background: #ff4e78;
+  color: white;
+}
+
+/* 💓 heartbeat */
+@keyframes heartbeat {
+  0%   { transform: translate(-50%, -50%) scale(1.5); }
+  50%  { transform: translate(-50%, -50%) scale(1.7); }
+  100% { transform: translate(-50%, -50%) scale(1.5); }
+}
+.slider {
+  width: 250px;
+  margin-top: 15px;
+  accent-color: #ff4e78;
+}
+/* 💥 final screen */
+#finalScreen {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  background: radial-gradient(circle,#ff4e78,black);
+  z-index: 5;
+}
+
+.loveText {
+  font-size: 60px;
+  transform: scale(0);
+  transition: 1s;
+}
